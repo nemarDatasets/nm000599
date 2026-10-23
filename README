@@ -1,0 +1,31 @@
+# Human submillimetre micro-ECoG, unlabelled 2 s windows (Rogers et al. 2019) - PRIVATE NEMAR COPY, DERIVATIVE
+
+Private NEMAR copy of figshare record 10.6084/m9.figshare.7633418.v4 (human subjects S1 and S2 only); do not publish. The record is openly released under CC-BY-4.0 (figshare licence field: "CC BY 4.0"). This copy was deposited as a PRIVATE, never-published NEMAR dataset by decision of Bruno Aristimunha (October 2026: "push everything to nemar private"; then: preprocessed and epoched time series count). Publication, release or any change of visibility is not authorised for this copy.
+
+## THESE ARE 2 s WINDOWS, NOT CONTINUOUS RECORDINGS
+The release splits each recording into 2.0 s windows (8001 samples at 4 kHz) without labels or timestamps. Each run here is one
+subject's windows concatenated in release order, so it is discontinuous at every window boundary (`RecordingType` = epoched);
+whether windows were contiguous or overlapping in the original recording is not stated.
+
+## Source and licence
+- figshare: Nicholas Rogers, "Micro-ECoG, unlabeled 2s windows" (version 4, 2019), doi:10.6084/m9.figshare.7633418. Licence
+  field of the record: "CC BY 4.0".
+- Paper: Rogers N, Hermiz J, Ganji M, Kaestner E, Kılıç K, Hossain L, Thunemann M, Cleary DR, Carter BS, Barba D, Devor A,
+  Halgren E, Dayeh SA, Gilja V, "Correlation Structure in Micro-ECoG Recordings is Described by Spatially Coherent Components",
+  PLoS Comput Biol 2019, doi:10.1371/journal.pcbi.1006769.
+- The record also holds two MOUSE sessions (M1_data.mat, M2_data.mat). They are not human data: they were not downloaded and
+  are NOT in this dataset.
+
+## Contents
+- 2 human subjects (`sub-S1`, `sub-S2` = release structs S1, S2): 527 and 326 windows, 37 and
+  44 channels, 0.4739 h of window signal in total.
+- Release text (info.txt, in sourcedata): "The provided data is the downsampled (from 20 KHz to 4 KHz) unfiltered LFP split into
+  2.0 s epochs ... There were experimental tasks and/or changes in anesthesia during the recordings, but the analysis that was
+  performed was unstructured which is how the data is being made available." Grids were placed on or near the superior
+  temporal gyrus; contact spacing 0.4 mm (release field gridspacing).
+- Values: float32 BrainVision = float32 cast of the release float64 values (max relative difference 5.96e-08); the exact
+  release values are kept in `sourcedata/figshare-7633418/` (MAT text-header creation day set to 01, data bytes identical).
+  Units and reference are not stated (`n/a`); channels.tsv gives the release `refs` channel numbers and the Intan metadata.
+- Channel names: release `custom_channel_name` without the hyphen (e.g. `A018`). The grid layout (release field `grid`, viewed
+  from above), `plotorder*` and, for S1, the undocumented `trigtype` field are kept in the sourcedata MAT files only.
+- `events.tsv`: one `epoch` row per window (index in release order).

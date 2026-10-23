@@ -1,0 +1,43 @@
+{
+  "Name": "Human submillimetre micro-ECoG, unlabelled 2 s windows (Rogers et al. 2019; figshare 7633418, S1 and S2) - private NEMAR copy, derivative",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "derivative",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Nicholas Rogers",
+    "John Hermiz",
+    "Mehran Ganji",
+    "Erik Kaestner",
+    "Kıvılcım Kılıç",
+    "Lorraine Hossain",
+    "Martin Thunemann",
+    "Daniel R Cleary",
+    "Bob S Carter",
+    "David Barba",
+    "Anna Devor",
+    "Eric Halgren",
+    "Shadi A Dayeh",
+    "Vikash Gilja"
+  ],
+  "HowToAcknowledge": "Cite the figshare record doi:10.6084/m9.figshare.7633418 (Rogers N, 2019) and Rogers N et al., 'Correlation Structure in Micro-ECoG Recordings is Described by Spatially Coherent Components', PLoS Comput Biol 2019, doi:10.1371/journal.pcbi.1006769.",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.6084/m9.figshare.7633418.v4",
+    "https://doi.org/10.1371/journal.pcbi.1006769"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.6084/m9.figshare.7633418.v4",
+      "URL": "https://figshare.com/articles/dataset/7633418"
+    }
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "Authors' preprocessing (Rogers et al. 2019)",
+      "Description": "Downsampled from 20 kHz to 4 kHz, otherwise unfiltered LFP, split into 2.0 s windows (info.txt)."
+    },
+    {
+      "Name": "dep1023e_conv.py",
+      "Description": "Windows concatenated per subject into BrainVision float32; release files in sourcedata/. Code in code/."
+    }
+  ]
+}

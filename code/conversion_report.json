@@ -1,0 +1,24 @@
+[
+{
+"subject": "S1",
+"stem": "sub-S1_task-unstructured_ieeg",
+"n_epochs": 527,
+"n_channels": 37,
+"n_samples": 4216527,
+"dur_s": 1054.13175,
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_exact": 156011498
+},
+{
+"subject": "S2",
+"stem": "sub-S2_task-unstructured_ieeg",
+"n_epochs": 326,
+"n_channels": 44,
+"n_samples": 2608326,
+"dur_s": 652.0815,
+"roundtrip": true,
+"mne_ok": true,
+"n_values_not_exact": 114766343
+}
+]

@@ -1,0 +1,10 @@
+[
+{
+"stem": "sub-S1_task-unstructured_ieeg",
+"max_rel_err_f32": 5.9597452279501966e-08
+},
+{
+"stem": "sub-S2_task-unstructured_ieeg",
+"max_rel_err_f32": 5.960213398287091e-08
+}
+]
