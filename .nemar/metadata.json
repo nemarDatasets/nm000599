@@ -1,0 +1,102 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Nicholas Rogers": {
+      "orcid": "0000-0003-0571-4291"
+    },
+    "John Hermiz": {
+      "orcid": "0000-0002-3450-0738"
+    },
+    "Mehran Ganji": {},
+    "Erik Kaestner": {
+      "orcid": "0000-0003-3252-5365"
+    },
+    "Kıvılcım Kılıç": {},
+    "Lorraine Hossain": {
+      "orcid": "0000-0001-7112-501X"
+    },
+    "Martin Thunemann": {
+      "orcid": "0000-0003-4139-079X"
+    },
+    "Daniel R Cleary": {},
+    "Bob S Carter": {},
+    "David Barba": {},
+    "Anna Devor": {},
+    "Eric Halgren": {
+      "orcid": "0000-0001-5926-6872"
+    },
+    "Shadi A Dayeh": {},
+    "Vikash Gilja": {
+      "orcid": "0000-0002-0619-2686"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.7633418.v4",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1371/journal.pcbi.1006769",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000599",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000599",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Human submillimetre micro-ECoG, unlabelled 2 s windows (Rogers et al. 2019; figshare 7633418, S1 and S2) - private NEMAR copy, derivative",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "resource_type_specific": "iEEG Dataset",
+  "sizes": [
+    "2.94 GB (7 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".mat",
+    ".py",
+    ".tsv",
+    ".txt",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "Derivative BIDS copy of human submillimetre micro-ECoG recordings from two subjects (S1, S2) originally released by Rogers et al. 2019. The data are unfiltered local field potentials downsampled from 20 kHz to 4 kHz and split into unlabelled 2.0 s windows, recorded with high-density grids (0.4 mm contact spacing) placed on or near the superior temporal gyrus. Windows are concatenated per subject, so runs are discontinuous at window boundaries. Recordings include unstructured experimental tasks and changes in anesthesia.",
+  "methods_description": "Micro-ECoG grids with 0.4 mm contact spacing were placed on or near the superior temporal gyrus. Signals were acquired with an Intan system at 20 kHz, downsampled to 4 kHz, left unfiltered, and split into 2.0 s windows (8001 samples). Windows were concatenated per subject and stored as float32 BrainVision files.",
+  "keywords": [
+    {
+      "term": "micro-ECoG"
+    },
+    {
+      "term": "Electrocorticography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
+    },
+    {
+      "term": "local field potential"
+    },
+    {
+      "term": "superior temporal gyrus"
+    },
+    {
+      "term": "spatial correlation structure"
+    },
+    {
+      "term": "high-density electrode grid"
+    }
+  ],
+  "source_hash": "202c1a13c6bd7007c90876601658aa71cede659a59a2691294ed08c46cdf2d3d"
+}
