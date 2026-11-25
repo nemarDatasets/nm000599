@@ -1,5 +1,5 @@
 {
-  "Name": "Human submillimetre micro-ECoG, unlabelled 2 s windows (Rogers et al. 2019; figshare 7633418, S1 and S2) - private NEMAR copy, derivative",
+  "Name": "Human submillimetre micro-electrocorticography unlabelled 2-second windows",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
@@ -39,5 +39,9 @@
       "Name": "dep1023e_conv.py",
       "Description": "Windows concatenated per subject into BrainVision float32; release files in sourcedata/. Code in code/."
     }
+  ],
+  "Version": "1.0.1",
+  "EthicsApprovals": [
+    "UC San Diego Health Institutional Review Board (protocol #121090); informed consent (Rogers et al. 2019, PLOS Computational Biology, doi:10.1371/journal.pcbi.1006769, PMC6386410)."
   ]
 }

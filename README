@@ -29,3 +29,7 @@ whether windows were contiguous or overlapping in the original recording is not 
 - Channel names: release `custom_channel_name` without the hyphen (e.g. `A018`). The grid layout (release field `grid`, viewed
   from above), `plotorder*` and, for S1, the undocumented `trigtype` field are kept in the sourcedata MAT files only.
 - `events.tsv`: one `epoch` row per window (index in release order).
+
+## Ethics
+
+UC San Diego Health Institutional Review Board (protocol #121090); informed consent (Rogers et al. 2019, PLOS Computational Biology, doi:10.1371/journal.pcbi.1006769, PMC6386410).

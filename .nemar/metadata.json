@@ -53,7 +53,7 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Human submillimetre micro-ECoG, unlabelled 2 s windows (Rogers et al. 2019; figshare 7633418, S1 and S2) - private NEMAR copy, derivative",
+  "title": "Human submillimetre micro-electrocorticography unlabelled 2-second windows",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "resource_type_general": "Dataset",
