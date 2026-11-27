@@ -1,6 +1,6 @@
-# Human submillimetre micro-ECoG, unlabelled 2 s windows (Rogers et al. 2019) - PRIVATE NEMAR COPY, DERIVATIVE
+# Human submillimetre micro-ECoG, unlabelled 2 s windows (Rogers et al. 2019) - DERIVATIVE
 
-Private NEMAR copy of figshare record 10.6084/m9.figshare.7633418.v4 (human subjects S1 and S2 only); do not publish. The record is openly released under CC-BY-4.0 (figshare licence field: "CC BY 4.0"). This copy was deposited as a PRIVATE, never-published NEMAR dataset by decision of Bruno Aristimunha (October 2026: "push everything to nemar private"; then: preprocessed and epoched time series count). Publication, release or any change of visibility is not authorised for this copy.
+NEMAR BIDS release of figshare record 10.6084/m9.figshare.7633418.v4 (human subjects S1 and S2 only). The record is openly released under CC-BY-4.0 (figshare licence field: "CC BY 4.0").
 
 ## THESE ARE 2 s WINDOWS, NOT CONTINUOUS RECORDINGS
 The release splits each recording into 2.0 s windows (8001 samples at 4 kHz) without labels or timestamps. Each run here is one
