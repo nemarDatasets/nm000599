@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Human submillimetre micro-electrocorticography unlabelled 2-second windows",
-  "description": "Submillimetre-resolution human micro-electrocorticography (micro-ECoG) recordings from two subjects, with grids placed on or near the superior temporal gyrus and 0.4 mm contact spacing. The data are unfiltered local field potentials downsampled to 4 kHz and split into unlabelled 2-second windows. Recordings were unstructured and may include experimental tasks or changes in anesthesia. The BIDS derivative is a conversion of the figshare release accompanying a study of spatially coherent components in micro-ECoG correlation structure.",
-  "methods_description": "Micro-ECoG was recorded with high-density grids (0.4 mm contact spacing) on or near the superior temporal gyrus in two human subjects. The signals were downsampled from 20 kHz to 4 kHz, left otherwise unfiltered, and split into 2.0 s windows (8001 samples). Per subject, windows were concatenated in release order into BrainVision float32 files.",
+  "title": "Human submillimetre micro-ECoG, unlabelled 2 s windows (Rogers et al. 2019) - DERIVATIVE",
+  "description": "A BIDS conversion of human submillimetre micro-electrocorticography (micro-ECoG) recordings from two subjects, originally released by Rogers et al. (2019). Grids with 0.4 mm contact spacing were placed on or near the superior temporal gyrus. Data are unfiltered local field potentials downsampled to 4 kHz and split into unlabelled 2 s windows, so each run is discontinuous at window boundaries. Recordings include unstructured experimental tasks and changes in anesthesia.",
+  "methods_description": "Unfiltered LFP was downsampled from 20 kHz to 4 kHz and split into 2.0 s windows (8001 samples). Windows were concatenated per subject in release order and stored as float32 BrainVision files. Grids with 0.4 mm contact spacing were placed on or near the superior temporal gyrus. The original release values are retained in sourcedata.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -38,7 +38,7 @@
   },
   "keywords": [
     {
-      "term": "micro-electrocorticography"
+      "term": "micro-ECoG"
     },
     {
       "term": "Electrocorticography",
@@ -50,9 +50,6 @@
     },
     {
       "term": "superior temporal gyrus"
-    },
-    {
-      "term": "high-density electrode grid"
     },
     {
       "term": "spatial correlation structure"
@@ -100,5 +97,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "0637a9bea82367513938920625da39716409690dff0d18a46f0a62499230834e"
+  "source_hash": "648205eec6b266548f57e943977221474fb965488707cc5eb2f99792ca7dfe82"
 }
