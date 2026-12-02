@@ -7,6 +7,11 @@ The release splits each recording into 2.0 s windows (8001 samples at 4 kHz) wit
 subject's windows concatenated in release order, so it is discontinuous at every window boundary (`RecordingType` = epoched);
 whether windows were contiguous or overlapping in the original recording is not stated.
 
+
+## Citation and contact
+
+Nicholas Rogers, John Hermiz, Mehran Ganji, Erik Kaestner, Kıvılcım Kılıç, Lorraine Hossain, Martin Thunemann, Daniel R Cleary, Bob S Carter, David Barba, Anna Devor, Eric Halgren, Shadi A Dayeh, Vikash Gilja. "Human submillimetre micro-ECoG, unlabelled 2 s windows (Rogers et al. 2019) - DERIVATIVE". https://figshare.com/articles/dataset/7633418. This deposit is a signal-identical BIDS conversion of that release.
+
 ## Source and licence
 - figshare: Nicholas Rogers, "Micro-ECoG, unlabeled 2s windows" (version 4, 2019), doi:10.6084/m9.figshare.7633418. Licence
   field of the record: "CC BY 4.0".
@@ -33,3 +38,12 @@ whether windows were contiguous or overlapping in the original recording is not 
 ## Ethics
 
 UC San Diego Health Institutional Review Board (protocol #121090); informed consent (Rogers et al. 2019, PLOS Computational Biology, doi:10.1371/journal.pcbi.1006769, PMC6386410).
+
+## Licence and ethics status (2026-12-02)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: UC San Diego Health Institutional Review Board (protocol #121090); informed consent (Rogers et al. 2019, PLOS Computational Biology, doi:10.1371/journal.pcbi.1006769, PMC6386410)..
+
+## At a glance
+
+- 2 participant(s); task(s): unstructured (conversion is signal-identical; details in Conversion below).
