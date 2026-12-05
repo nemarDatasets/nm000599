@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Human submillimetre micro-ECoG, unlabelled 2 s windows (Rogers et al. 2019) - DERIVATIVE",
-  "description": "A BIDS conversion of human submillimetre micro-electrocorticography (micro-ECoG) recordings from two subjects, originally released by Rogers et al. (2019). Grids with 0.4 mm contact spacing were placed on or near the superior temporal gyrus. Data are unfiltered local field potentials downsampled to 4 kHz and split into unlabelled 2 s windows, so each run is discontinuous at window boundaries. Recordings include unstructured experimental tasks and changes in anesthesia.",
-  "methods_description": "Unfiltered LFP was downsampled from 20 kHz to 4 kHz and split into 2.0 s windows (8001 samples). Windows were concatenated per subject in release order and stored as float32 BrainVision files. Grids with 0.4 mm contact spacing were placed on or near the superior temporal gyrus. The original release values are retained in sourcedata.",
+  "description": "A BIDS derivative iEEG release of human submillimetre micro-ECoG recordings from two participants (S1 and S2), originally published by Rogers et al. (2019). The data are unfiltered local field potentials downsampled from 20 kHz to 4 kHz and split into unlabelled 2.0 s windows. Grids with 0.4 mm contact spacing were placed on or near the superior temporal gyrus. The recordings were unstructured and span experimental tasks and/or changes in anesthesia.",
+  "methods_description": "Micro-ECoG grids with 0.4 mm contact spacing were placed on or near the superior temporal gyrus. Signals were recorded at 20 kHz, downsampled to 4 kHz, left unfiltered, and split into 2.0 s windows (8001 samples). For this release, the windows were concatenated per subject into float32 BrainVision files.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -38,6 +38,9 @@
   },
   "keywords": [
     {
+      "term": "iEEG"
+    },
+    {
       "term": "micro-ECoG"
     },
     {
@@ -46,7 +49,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
     },
     {
-      "term": "local field potentials"
+      "term": "local field potential"
     },
     {
       "term": "superior temporal gyrus"
@@ -88,7 +91,6 @@
   "formats": [
     ".eeg",
     ".json",
-    ".mat",
     ".md",
     ".py",
     ".tsv",
@@ -97,5 +99,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "648205eec6b266548f57e943977221474fb965488707cc5eb2f99792ca7dfe82"
+  "source_hash": "ace32149e44746ae953855e5b9c2b45615e23dad38b5f2af8e0a53ba2695ad07"
 }
