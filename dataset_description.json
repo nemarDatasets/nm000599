@@ -40,7 +40,7 @@
       "Description": "Windows concatenated per subject into BrainVision float32; release files in sourcedata/. Code in code/."
     }
   ],
-  "Version": "1.0.2",
+  "Version": "1.0.3",
   "EthicsApprovals": [
     "UC San Diego Health Institutional Review Board (protocol #121090); informed consent (Rogers et al. 2019, PLOS Computational Biology, doi:10.1371/journal.pcbi.1006769, PMC6386410)."
   ]
