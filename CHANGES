@@ -1,3 +1,6 @@
+1.0.4 2026-12-06
+  - events.json: column descriptions added (enrich_events).
+
 1.0.3 2026-12-05
   - set dataset Name (upstream).
   - removed 2 redundant original source file(s) (2 x .mat) from the release tree.
