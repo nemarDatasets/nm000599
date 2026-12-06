@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Human submillimetre micro-ECoG, unlabelled 2 s windows (Rogers et al. 2019) - DERIVATIVE",
-  "description": "A BIDS derivative iEEG release of human submillimetre micro-ECoG recordings from two participants (S1 and S2), originally published by Rogers et al. (2019). The data are unfiltered local field potentials downsampled from 20 kHz to 4 kHz and split into unlabelled 2.0 s windows. Grids with 0.4 mm contact spacing were placed on or near the superior temporal gyrus. The recordings were unstructured and span experimental tasks and/or changes in anesthesia.",
-  "methods_description": "Micro-ECoG grids with 0.4 mm contact spacing were placed on or near the superior temporal gyrus. Signals were recorded at 20 kHz, downsampled to 4 kHz, left unfiltered, and split into 2.0 s windows (8001 samples). For this release, the windows were concatenated per subject into float32 BrainVision files.",
+  "description": "A BIDS derivative iEEG dataset containing human submillimetre micro-ECoG recordings from two participants (S1 and S2), originally released by Rogers et al. (2019). The data are unfiltered local field potentials downsampled from 20 kHz to 4 kHz and split into unlabelled 2 s windows. Grids with 0.4 mm contact spacing were placed on or near the superior temporal gyrus during unstructured activity, with possible task or anesthesia changes. Windows are concatenated per subject, so the recordings are discontinuous at window boundaries.",
+  "methods_description": "Micro-ECoG grids with 0.4 mm contact spacing were placed on or near the superior temporal gyrus in human participants. Signals were downsampled from 20 kHz to 4 kHz, left unfiltered, and split into 2.0 s windows (8001 samples). The windows were concatenated per subject and converted to float32 BrainVision format.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -38,10 +38,10 @@
   },
   "keywords": [
     {
-      "term": "iEEG"
+      "term": "micro-ECoG"
     },
     {
-      "term": "micro-ECoG"
+      "term": "iEEG"
     },
     {
       "term": "Electrocorticography",
@@ -99,5 +99,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "ace32149e44746ae953855e5b9c2b45615e23dad38b5f2af8e0a53ba2695ad07"
+  "source_hash": "431a033da24c085ab67ccdcf0b1e99e224a71909493fe7ddc63863e750be1d92"
 }
