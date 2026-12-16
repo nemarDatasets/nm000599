@@ -13,7 +13,7 @@ whether windows were contiguous or overlapping in the original recording is not 
 
 ## Citation and contact
 
-Nicholas Rogers, John Hermiz, Mehran Ganji, Erik Kaestner, Kıvılcım Kılıç, Lorraine Hossain, Martin Thunemann, Daniel R Cleary, Bob S Carter, David Barba, Anna Devor, Eric Halgren, Shadi A Dayeh, Vikash Gilja. "Human submillimetre micro-ECoG, unlabelled 2 s windows (Rogers et al. 2019) - DERIVATIVE". https://figshare.com/articles/dataset/7633418. This deposit is a signal-identical BIDS conversion of that release.
+Nicholas Rogers, John Hermiz, Mehran Ganji, Erik Kaestner, Kıvılcım Kılıç, Lorraine Hossain, Martin Thunemann, Daniel R Cleary, Bob S Carter, David Barba, Anna Devor, Eric Halgren, Shadi A Dayeh, Vikash Gilja. "Human submillimetre micro-ECoG, unlabelled 2 s windows (Rogers et al. 2019) - DERIVATIVE". https://figshare.com/articles/dataset/7633418. This deposit is a converted from upstream recordings BIDS conversion of that release.
 
 ## Source and licence
 - figshare: Nicholas Rogers, "Micro-ECoG, unlabeled 2s windows" (version 4, 2019), doi:10.6084/m9.figshare.7633418. Licence
@@ -49,7 +49,7 @@ UC San Diego Health Institutional Review Board (protocol #121090); informed cons
 
 ## At a glance
 
-- 2 participant(s); task(s): unstructured (conversion is signal-identical; details in Conversion below).
+- 2 participant(s); task(s): unstructured (conversion is converted from upstream recordings; details in Conversion below).
 
 ## Source files not included in this release
 
