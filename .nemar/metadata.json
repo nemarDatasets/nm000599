@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Human submillimetre micro-ECoG, unlabelled 2 s windows (Rogers et al. 2019) - DERIVATIVE",
-  "description": "A BIDS derivative iEEG dataset containing human submillimetre micro-ECoG recordings from two participants (S1 and S2), originally released by Rogers et al. (2019). The data are unfiltered local field potentials downsampled from 20 kHz to 4 kHz and split into unlabelled 2 s windows. Grids with 0.4 mm contact spacing were placed on or near the superior temporal gyrus during unstructured activity, with possible task or anesthesia changes. Windows are concatenated per subject, so the recordings are discontinuous at window boundaries.",
-  "methods_description": "Micro-ECoG grids with 0.4 mm contact spacing were placed on or near the superior temporal gyrus in human participants. Signals were downsampled from 20 kHz to 4 kHz, left unfiltered, and split into 2.0 s windows (8001 samples). The windows were concatenated per subject and converted to float32 BrainVision format.",
+  "description": "A BIDS derivative iEEG dataset of human submillimetre micro-electrocorticography (micro-ECoG) recordings from two participants, with grids placed on or near the superior temporal gyrus. The data are unfiltered local field potentials downsampled from 20 kHz to 4 kHz and split into unlabelled 2 s windows. Each run concatenates one subject's windows in release order, so it is discontinuous at window boundaries. The dataset is a BIDS conversion of a figshare release accompanying a study of spatially coherent components in micro-ECoG correlation structure.",
+  "methods_description": "Micro-ECoG grids with 0.4 mm contact spacing were placed on or near the superior temporal gyrus in human participants. Recordings were acquired at 20 kHz, downsampled to 4 kHz, left otherwise unfiltered, and split into 2.0 s windows (8001 samples). Experimental tasks and anesthesia changes occurred during recording, but the analysis was unstructured. Windows were concatenated per subject and stored as float32 BrainVision files.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -90,6 +90,7 @@
   ],
   "formats": [
     ".eeg",
+    ".html",
     ".json",
     ".md",
     ".py",
@@ -99,5 +100,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "431a033da24c085ab67ccdcf0b1e99e224a71909493fe7ddc63863e750be1d92"
+  "source_hash": "9c573c6271e3b573e905c9b2ed2c8bd4c5dcdfd5cb100b9b89fb5a73b859ce9d"
 }
