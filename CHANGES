@@ -1,3 +1,7 @@
+1.0.6	2026-12-20
+  - Aligned the dataset Name, README, and converter constant with the upstream Figshare title.
+  - Wrote the official NEMAR CC-BY-4.0 LICENSE.
+
 1.0.5	2026-12-20
   - Scrubbed `code/` of worker tags, internal paths, and unrelated dataset workflows; renamed the converter to `convert_rogers2019_bids.py`.
   - Added the official NEMAR CC-BY-4.0 LICENSE and pinned the Figshare source to version 4.

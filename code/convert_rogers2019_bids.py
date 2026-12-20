@@ -12,7 +12,7 @@ import scipy.io as sio
 
 from b3w3_common import add_electrodes_na, write_vhdr, wjson, wtsv
 
-NAME = "Human submillimetre micro-ECoG, unlabelled 2 s windows (Rogers et al. 2019) - DERIVATIVE"
+NAME = "Micro-ECoG, unlabeled 2s windows (figshare:7633418)"
 COLS = ["name", "type", "units", "low_cutoff", "high_cutoff", "sampling_frequency", "reference", "group", "status", "status_description", "description"]
 
 
