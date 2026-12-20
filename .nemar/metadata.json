@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Human submillimetre micro-ECoG, unlabelled 2 s windows (Rogers et al. 2019) - DERIVATIVE",
-  "description": "A BIDS derivative conversion of the human micro-ECoG recordings from Rogers et al. (2019), covering two subjects (S1 and S2) with submillimetre-spaced grids placed on or near the superior temporal gyrus. The data are unfiltered local field potentials downsampled from 20 kHz to 4 kHz and split into unlabelled 2 s windows. The windows are concatenated per subject in release order, so the recordings are discontinuous at window boundaries. Experimental tasks and anesthesia changes occurred during recording, but the original analysis was unstructured.",
-  "methods_description": "Micro-ECoG was recorded with submillimetre grids (0.4 mm contact spacing) on or near the superior temporal gyrus in two human subjects, using Intan acquisition. Signals were downsampled from 20 kHz to 4 kHz and split into 2.0 s windows (8001 samples). For BIDS conversion the windows were concatenated per subject into BrainVision float32 files.",
+  "title": "Micro-ECoG, unlabeled 2s windows (figshare:7633418)",
+  "description": "Human submillimetre micro-electrocorticography (micro-ECoG) recordings from two subjects, provided as unlabeled 2-second windows downsampled from 20 kHz to 4 kHz. Grids with 0.4 mm contact spacing were placed on or near the superior temporal gyrus, with 37 and 44 channels respectively. The data accompany a study of correlation structure in micro-ECoG recordings and are converted to BIDS iEEG as a derivative of the figshare release.",
+  "methods_description": "Micro-ECoG was recorded with Intan-based acquisition from grids on or near the superior temporal gyrus. Unfiltered LFP was downsampled from 20 kHz to 4 kHz and split into 2.0 s windows. Windows were concatenated per subject and stored as BrainVision float32. Experimental tasks and/or anesthesia changes occurred during recording, but the analysis was unstructured.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -100,5 +100,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "bfef7a092cf9c932cc4d4cd24c3471d02be1691d5de0ef41ce227999752fd703"
+  "source_hash": "559cd56a312e023ec02c47947179b3ec7ea2c76be2e3ad09022530ccc5a4e7b3"
 }
