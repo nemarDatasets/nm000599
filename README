@@ -2,7 +2,7 @@
 
 ## What this dataset is
 
-BIDS (derivative) iEEG dataset: Human submillimetre micro-ECoG, unlabelled 2 s windows (Rogers et al. 2019) - DERIVATIVE. This deposit contains 2 participant(s); 2 iEEG recording(s); task(s): unstructured. Source record: https://figshare.com/articles/dataset/7633418.
+BIDS (derivative) iEEG dataset: Human submillimetre micro-ECoG, unlabelled 2 s windows (Rogers et al. 2019) - DERIVATIVE. This deposit contains 2 subjects (`sub-S1`, `sub-S2`) and 2 iEEG recordings: 37 channels for `sub-S1` and 44 channels for `sub-S2`; both are BrainVision `.vhdr`/`.vmrk`/`.eeg` recordings of epoched concatenated 2.0 s windows at 4000.0 Hz. Source record: https://figshare.com/articles/dataset/7633418.
 NEMAR BIDS release of figshare record 10.6084/m9.figshare.7633418.v4 (human subjects S1 and S2 only). The record is openly released under CC-BY-4.0 (figshare licence field: "CC BY 4.0").
 
 ## THESE ARE 2 s WINDOWS, NOT CONTINUOUS RECORDINGS
@@ -13,7 +13,7 @@ whether windows were contiguous or overlapping in the original recording is not 
 
 ## Citation and contact
 
-Nicholas Rogers, John Hermiz, Mehran Ganji, Erik Kaestner, Kıvılcım Kılıç, Lorraine Hossain, Martin Thunemann, Daniel R Cleary, Bob S Carter, David Barba, Anna Devor, Eric Halgren, Shadi A Dayeh, Vikash Gilja. "Human submillimetre micro-ECoG, unlabelled 2 s windows (Rogers et al. 2019) - DERIVATIVE". https://figshare.com/articles/dataset/7633418. This deposit is a converted from upstream recordings BIDS conversion of that release.
+Nicholas Rogers, John Hermiz, Mehran Ganji, Erik Kaestner, Kıvılcım Kılıç, Lorraine Hossain, Martin Thunemann, Daniel R Cleary, Bob S Carter, David Barba, Anna Devor, Eric Halgren, Shadi A Dayeh, Vikash Gilja. "Human submillimetre micro-ECoG, unlabelled 2 s windows (Rogers et al. 2019) - DERIVATIVE". https://figshare.com/articles/dataset/7633418. This deposit is a BIDS conversion of that release.
 
 ## Source and licence
 - figshare: Nicholas Rogers, "Micro-ECoG, unlabeled 2s windows" (version 4, 2019), doi:10.6084/m9.figshare.7633418. Licence
@@ -31,12 +31,30 @@ Nicholas Rogers, John Hermiz, Mehran Ganji, Erik Kaestner, Kıvılcım Kılıç,
   2.0 s epochs ... There were experimental tasks and/or changes in anesthesia during the recordings, but the analysis that was
   performed was unstructured which is how the data is being made available." Grids were placed on or near the superior
   temporal gyrus; contact spacing 0.4 mm (release field gridspacing).
-- Values: float32 BrainVision = float32 cast of the release float64 values (max relative difference 5.96e-08); the exact
-  release values are kept in `sourcedata/figshare-7633418/` (MAT text-header creation day set to 01, data bytes identical).
+- Values: float32 BrainVision = float32 cast of the release float64 values (max relative difference 5.96e-08). The original
+  `.mat` files (`S1_data.mat`, `S2_data.mat`) were removed in version 1.0.3 and are not included in `sourcedata/`; only
+  the release `info.txt` is retained there.
   Units and reference are not stated (`n/a`); channels.tsv gives the release `refs` channel numbers and the Intan metadata.
 - Channel names: release `custom_channel_name` without the hyphen (e.g. `A018`). The grid layout (release field `grid`, viewed
-  from above), `plotorder*` and, for S1, the undocumented `trigtype` field are kept in the sourcedata MAT files only.
+  from above), `plotorder*` and, for S1, the undocumented `trigtype` field are not included in this release.
 - `events.tsv`: one `epoch` row per window (index in release order).
+
+## Directory layout
+
+```
+LICENSE
+README
+CHANGES
+dataset_description.json
+participants.tsv
+participants.json
+task-unstructured_events.json
+code/                         conversion script, helper, reports, and code README
+sourcedata/figshare-7633418/  info.txt
+derivatives/neuralreport/     neuralreport derivative metadata/report
+sub-S1/ieeg/                  BrainVision recording, sidecars, events, channels, electrodes
+sub-S2/ieeg/                  BrainVision recording, sidecars, events, channels, electrodes
+```
 
 ## Ethics
 
@@ -45,11 +63,11 @@ UC San Diego Health Institutional Review Board (protocol #121090); informed cons
 ## Licence and ethics status (2026-12-02)
 
 - Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
-- Ethics approvals recorded in dataset_description.json: UC San Diego Health Institutional Review Board (protocol #121090); informed consent (Rogers et al. 2019, PLOS Computational Biology, doi:10.1371/journal.pcbi.1006769, PMC6386410)..
+- Ethics approvals recorded in dataset_description.json: UC San Diego Health Institutional Review Board (protocol #121090); informed consent (Rogers et al. 2019, PLOS Computational Biology, doi:10.1371/journal.pcbi.1006769, PMC6386410).
 
 ## At a glance
 
-- 2 participant(s); task(s): unstructured (conversion is converted from upstream recordings; details in Conversion below).
+- 2 participants; task: unstructured. See `## Conversion` below.
 
 ## Source files not included in this release
 
@@ -57,4 +75,4 @@ The original upstream files that the BIDS conversion was made from (2 x .mat) ar
 
 ## Conversion
 
-Converted to BIDS iEEG (`DatasetType`: `derivative`) using Authors' preprocessing (Rogers et al. 2019), dep1023e_conv.py without altering the underlying signal values. Sidecar sampling frequency: 4000.0 Hz.
+Converted to BIDS iEEG (`DatasetType`: `derivative`) using Authors' preprocessing (Rogers et al. 2019), with each subject's 2.0 s windows concatenated in release order. Sidecar sampling frequency: 4000.0 Hz.

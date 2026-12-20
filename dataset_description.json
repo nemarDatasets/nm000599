@@ -28,7 +28,7 @@
     {
       "DOI": "10.6084/m9.figshare.7633418.v4",
       "URL": "https://figshare.com/articles/dataset/7633418",
-      "Version": "1"
+      "Version": "4"
     }
   ],
   "GeneratedBy": [
@@ -37,11 +37,11 @@
       "Description": "Downsampled from 20 kHz to 4 kHz, otherwise unfiltered LFP, split into 2.0 s windows (info.txt)."
     },
     {
-      "Name": "dep1023e_conv.py",
-      "Description": "Windows concatenated per subject into BrainVision float32; release files in sourcedata/. Code in code/."
+      "Name": "convert_rogers2019_bids.py",
+      "Description": "Windows concatenated per subject into BrainVision float32; conversion source metadata is documented in sourcedata/figshare-7633418/info.txt. Code in code/."
     }
   ],
-  "Version": "1.0.4",
+  "Version": "1.0.5",
   "EthicsApprovals": [
     "UC San Diego Health Institutional Review Board (protocol #121090); informed consent (Rogers et al. 2019, PLOS Computational Biology, doi:10.1371/journal.pcbi.1006769, PMC6386410)."
   ]
