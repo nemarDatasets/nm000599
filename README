@@ -1,5 +1,7 @@
 # Micro-ECoG, unlabeled 2s windows (figshare:7633418)
 
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+
 ## What this dataset is
 
 BIDS (derivative) iEEG dataset: Micro-ECoG, unlabeled 2s windows (figshare:7633418). This is human submillimetre micro-ECoG from 2 subjects (`sub-S1`, `sub-S2`) and 2 iEEG recordings: 37 channels for `sub-S1` and 44 channels for `sub-S2`; both are BrainVision `.vhdr`/`.vmrk`/`.eeg` recordings of epoched concatenated 2.0 s windows at 4000.0 Hz. Source record: https://figshare.com/articles/dataset/7633418.
