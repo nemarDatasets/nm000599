@@ -1,3 +1,6 @@
+1.0.9	2026-12-25
+	- Aligned catalog creators with the dataset record and documented the directory layout.
+
 1.0.8	2026-12-25
 	- Restored the exact Figshare v4 title and creator. Pinned the citation and documented acquisition, reference contacts and the scope of the human recordings. Replaced the placeholder report with NeuralReport checks of both recordings.
 

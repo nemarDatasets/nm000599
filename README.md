@@ -23,3 +23,7 @@ Rogers et al. (2019), [Methods, Ethics statement](https://doi.org/10.1371/journa
 ## Conversion
 
 The conversion script and numerical checks are in `code/`. See `code/README.md` for the input requirements. The two BrainVision triplets are accompanied by iEEG sidecars, channel tables, electrode tables and events.
+
+## Directory layout
+
+The root contains participant tables and dataset metadata. Each `sub-*/ieeg/` directory contains one BrainVision triplet and accompanying sidecars. Quality reports are under `derivatives/neuralreport/`.
