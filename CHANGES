@@ -40,3 +40,4 @@
 
 1.0.1	2026-11-25
   - Prepare for NEMAR publication: add verified EthicsApprovals, synchronize open License where applicable, clean dataset Name, and add standard NEMAR BIDS validation workflows.
+	- Align Authors with dataset metadata and add Directory layout section to README.
