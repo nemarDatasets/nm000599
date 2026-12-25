@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Micro-ECoG, unlabeled 2s windows (figshare:7633418)",
-  "description": "Human submillimetre micro-electrocorticography (micro-ECoG) recordings from two subjects, provided as unlabeled 2-second windows downsampled from 20 kHz to 4 kHz. Grids with 0.4 mm contact spacing were placed on or near the superior temporal gyrus, with 37 and 44 channels respectively. The data accompany a study of correlation structure in micro-ECoG recordings and are converted to BIDS iEEG as a derivative of the figshare release.",
-  "methods_description": "Micro-ECoG was recorded with Intan-based acquisition from grids on or near the superior temporal gyrus. Unfiltered LFP was downsampled from 20 kHz to 4 kHz and split into 2.0 s windows. Windows were concatenated per subject and stored as BrainVision float32. Experimental tasks and/or anesthesia changes occurred during recording, but the analysis was unstructured.",
+  "description": "Human submillimetre micro-ECoG recordings from two subjects, with grids placed on or near the superior temporal gyrus at 0.4 mm contact spacing. Data are unfiltered LFP downsampled from 20 kHz to 4 kHz and split into unlabeled 2.0 s windows, so each concatenated run is discontinuous at window boundaries. This is a BIDS iEEG derivative conversion of a figshare release accompanying a study of correlation structure in micro-ECoG.",
+  "methods_description": "Micro-ECoG was recorded from human subjects with Intan acquisition at 20 kHz, then downsampled to 4 kHz and split into 2.0 s windows (8001 samples). The windows for each subject were concatenated in release order and stored as float32 BrainVision files. Recordings included experimental tasks and/or changes in anesthesia, but the analysis was unstructured.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -41,7 +41,7 @@
       "term": "micro-ECoG"
     },
     {
-      "term": "iEEG"
+      "term": "intracranial EEG"
     },
     {
       "term": "Electrocorticography",
@@ -95,10 +95,9 @@
     ".md",
     ".py",
     ".tsv",
-    ".txt",
     ".vhdr",
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "559cd56a312e023ec02c47947179b3ec7ea2c76be2e3ad09022530ccc5a4e7b3"
+  "source_hash": "d7b7e684e6c8c621177d23d11b698c24a599e88705bf8bc5d366f567a5077c36"
 }
