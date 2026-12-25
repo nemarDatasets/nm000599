@@ -8,7 +8,7 @@
     "John Hermiz",
     "Mehran Ganji",
     "Erik Kaestner",
-    "K\u0131v\u0131lc\u0131m K\u0131l\u0131\u00e7",
+    "Kıvılcım Kılıç",
     "Lorraine Hossain",
     "Martin Thunemann",
     "Daniel R Cleary",
@@ -38,11 +38,11 @@
     },
     {
       "Name": "convert_rogers2019_bids.py",
-      "Description": "Windows concatenated per subject into BrainVision float32; conversion source metadata is documented in sourcedata/figshare-7633418/info.txt. Code in code/."
+      "Description": "Windows concatenated per subject into BrainVision float32. Code in code/."
     }
   ],
-  "Version": "1.0.6",
+  "Version": "1.0.7",
   "EthicsApprovals": [
-    "UC San Diego Health Institutional Review Board (protocol #121090); informed consent (Rogers et al. 2019, PLOS Computational Biology, doi:10.1371/journal.pcbi.1006769, PMC6386410)."
+    "All human subject research was conducted in accordance with a study protocol that was reviewed and approved by the UC San Diego Health Institutional Review Board (protocol #121090)."
   ]
 }

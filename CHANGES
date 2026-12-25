@@ -1,3 +1,6 @@
+1.0.7	2026-12-25
+	- EthicsApprovals is now a verbatim quote from the paper; removed README references to the deleted sourcedata/ tree.
+
 1.0.6	2026-12-20
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - Aligned the dataset Name, README, and converter constant with the upstream Figshare title.

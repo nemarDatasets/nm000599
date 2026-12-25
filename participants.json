@@ -1,4 +1,7 @@
 {
+  "participant_id": {
+    "Description": "Unique participant identifier"
+  },
   "species": {
     "Description": "species"
   },
