@@ -12,7 +12,7 @@ import scipy.io as sio
 
 from b3w3_common import add_electrodes_na, write_vhdr, wjson, wtsv
 
-NAME = "Micro-ECoG, unlabeled 2s windows (figshare:7633418)"
+NAME = "Micro-ECoG, unlabeled 2s windows"
 COLS = ["name", "type", "units", "low_cutoff", "high_cutoff", "sampling_frequency", "reference", "group", "status", "status_description", "description"]
 
 
@@ -50,10 +50,10 @@ def convert(source_dir, output_dir):
         for name, native, item in zip(names, native_names, info):
             impedance = np.atleast_1d(item.electrode_impedance_magnitude)
             value = impedance.flat[0] if impedance.size else "n/a"
-            rows.append([name, "ECOG", "n/a", "n/a", "n/a", sampling_frequency, "n/a (release field refs: " + ",".join(map(str, refs)) + ")", "grid", "good", "n/a", f"Intan native channel {native}, port {item.port_name}; release impedance magnitude {value} (0 = not measured)"])
+            rows.append([name, "ECOG", "n/a", "n/a", "n/a", sampling_frequency, "Nearby larger electrodes (release field refs: " + ",".join(map(str, refs)) + ")", "grid", "good", "n/a", f"Intan native channel {native}, port {item.port_name}; release impedance magnitude {value} (0 = not measured)"])
         wtsv(directory / f"{bids_subject}_task-unstructured_channels.tsv", COLS, rows)
         duration = data.shape[0] / sampling_frequency
-        wjson(directory / f"{stem}.json", {"TaskName": "unstructured", "TaskDescription": "Unlabelled 2.0 s windows; the release describes experimental tasks and/or changes in anaesthesia but provides no window labels.", "SamplingFrequency": sampling_frequency, "PowerLineFrequency": 60, "SoftwareFilters": {"Downsampling": {"Description": "20 kHz to 4 kHz by the authors; otherwise unfiltered LFP (release info.txt)"}}, "iEEGReference": "n/a (release field refs lists channel numbers " + ",".join(map(str, refs)) + ")", "iEEGGround": "n/a", "iEEGPlacementScheme": "submillimetre micro-ECoG grid on or near the superior temporal gyrus, 0.4 mm contact spacing (release info.txt)", "ECOGChannelCount": channel_count, "SEEGChannelCount": 0, "RecordingType": "epoched", "EpochLength": round(points_per_epoch / sampling_frequency, 6), "RecordingDuration": round(duration, 6)})
+        wjson(directory / f"{stem}.json", {"TaskName": "unstructured", "TaskDescription": "Unlabelled 2.0 s windows; the release describes experimental tasks and/or changes in anaesthesia but provides no window labels.", "SamplingFrequency": sampling_frequency, "PowerLineFrequency": 60, "SoftwareFilters": {"Downsampling": {"Description": "20 kHz to 4 kHz by the authors; otherwise unfiltered LFP (release info.txt)"}}, "iEEGReference": "Larger electrodes within a few centimeters of the grid (release field refs lists channel numbers " + ",".join(map(str, refs)) + ")", "iEEGGround": "Scalp", "Manufacturer": "Intan Technologies", "ManufacturersModelName": "RHD2000", "iEEGPlacementScheme": "submillimetre micro-ECoG grid on or near the superior temporal gyrus, 0.4 mm contact spacing (release info.txt)", "ECOGChannelCount": channel_count, "SEEGChannelCount": 0, "RecordingType": "epoched", "EpochLength": round(points_per_epoch / sampling_frequency, 6), "RecordingDuration": round(duration, 6)})
         reports.append({"subject": subject, "stem": stem, "n_epochs": len(epochs), "n_channels": channel_count, "n_samples": int(data.shape[0]), "dur_s": duration})
     add_electrodes_na(output_dir, "No contact coordinates in the release (x, y, z = n/a); names are the release channel names.", spatial_ref="none: the release has no electrode coordinates")
     return reports

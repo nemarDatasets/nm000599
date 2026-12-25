@@ -1,3 +1,6 @@
+1.0.8	2026-12-25
+	- Restored the exact Figshare v4 title and creator. Pinned the citation and documented acquisition, reference contacts and the scope of the human recordings. Replaced the placeholder report with NeuralReport checks of both recordings.
+
 1.0.7	2026-12-25
 	- EthicsApprovals is now a verbatim quote from the paper; removed README references to the deleted sourcedata/ tree.
 

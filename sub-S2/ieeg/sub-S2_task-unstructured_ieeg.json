@@ -8,12 +8,14 @@
       "Description": "20 kHz -> 4 kHz by the authors; otherwise unfiltered LFP (info.txt)"
     }
   },
-  "iEEGReference": "n/a (release field refs lists channel numbers 16,20)",
-  "iEEGGround": "n/a",
+  "iEEGReference": "Larger electrodes within a few centimeters of the grid (release field refs lists channel numbers 16,20)",
+  "iEEGGround": "Scalp",
   "iEEGPlacementScheme": "submillimetre micro-ECoG grid on or near the superior temporal gyrus, 0.4 mm contact spacing (info.txt)",
   "ECOGChannelCount": 44,
   "SEEGChannelCount": 0,
   "RecordingType": "epoched",
   "EpochLength": 2.00025,
-  "RecordingDuration": 652.0815
+  "RecordingDuration": 652.0815,
+  "Manufacturer": "Intan Technologies",
+  "ManufacturersModelName": "RHD2000"
 }
