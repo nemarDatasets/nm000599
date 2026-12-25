@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Micro-ECoG, unlabeled 2s windows (figshare:7633418)",
-  "description": "Human submillimetre micro-ECoG recordings from two subjects, with grids placed on or near the superior temporal gyrus at 0.4 mm contact spacing. The data are unfiltered LFP downsampled from 20 kHz to 4 kHz and split into unlabeled 2.0 s windows. Windows are concatenated per subject in release order, so the recordings are discontinuous at window boundaries. This is a BIDS iEEG derivative of a figshare release accompanying a study of correlation structure in micro-ECoG.",
-  "methods_description": "Micro-ECoG was recorded from human subjects with Intan acquisition at 20 kHz, then downsampled to 4 kHz. The unfiltered LFP was split into 2.0 s epochs (8001 samples). Experimental tasks and changes in anesthesia occurred during recording, but the analysis was unstructured. Windows were converted to BrainVision float32 format per subject.",
+  "title": "Micro-ECoG, unlabeled 2s windows",
+  "description": "This BIDS derivative contains two human micro-ECoG recordings, converted from the figshare release of Rogers et al. (2019). Each recording concatenates unlabeled, nominally 2 s windows of local field potentials sampled at 4000 Hz. The two recordings contain 527 windows with 37 channels and 326 windows with 44 channels. Window boundaries are discontinuities, and the source provides no timestamps or condition labels.",
+  "methods_description": "Recordings were acquired with an Intan RHD2000 system at 20 kHz, using larger nearby electrodes as references and a scalp ground. The source authors downsampled the data to 4 kHz and split them into windows of 8001 samples. The windows were concatenated per subject and written as BrainVision float32 files with iEEG sidecars.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -41,18 +41,15 @@
       "term": "micro-ECoG"
     },
     {
-      "term": "iEEG"
-    },
-    {
       "term": "Electrocorticography",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
     },
     {
-      "term": "local field potential"
+      "term": "local field potentials"
     },
     {
-      "term": "superior temporal gyrus"
+      "term": "human intracranial recordings"
     },
     {
       "term": "spatial correlation structure"
@@ -99,5 +96,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "5abc60ba9a3063d8af57ee3ca9630ff81bc026e9d331a9386f22061fcc2f6043"
+  "source_hash": "5fcfdbcd7a8177040c112b8685c3cfa44db4f5b9e1fe409c294d5c28cccfb0a8"
 }
