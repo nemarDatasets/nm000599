@@ -2,13 +2,20 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Micro-ECoG, unlabeled 2s windows",
-  "description": "A BIDS derivative of human micro-electrocorticography (micro-ECoG) recordings from two participants, originally released as unlabeled 2-second windows. Windows were downsampled to 4 kHz and concatenated per participant into BrainVision files, yielding 853 windows (about 0.47 hours) across 37- and 44-channel recordings. The source provides no timestamps or condition labels, so window boundaries represent discontinuities.",
-  "methods_description": "Recordings were acquired with an Intan RHD2000 system at 20 kHz, using larger nearby electrodes as references and a scalp ground. Signals were downsampled to 4000 Hz and split into nominal 2 s windows (8001 samples each). Windows were concatenated per participant into float32 BrainVision files with iEEG sidecars, channel tables and epoch events.",
+  "description": "A BIDS derivative of human micro-electrocorticography (micro-ECoG) recordings from two participants, originally released by Rogers and colleagues. Recordings were downsampled from 20 kHz to 4 kHz and split into nominal 2 s windows, which are concatenated per participant in release order. The 853 windows (about 0.47 hours of signal) carry no condition labels or timestamps, so window boundaries are discontinuities.",
+  "methods_description": "Recordings were acquired with an Intan RHD2000 system at 20 kHz, using larger nearby electrodes as references and a scalp ground. The source signals were downsampled to 4000 Hz and divided into windows of 8001 samples (about 2 s). The windows were converted from MATLAB arrays to BrainVision float32 with iEEG BIDS sidecars.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
     "Nicholas Rogers": {
       "orcid": "0000-0003-0571-4291"
+    },
+    "John Hermiz": {
+      "orcid": "0000-0002-3450-0738"
+    },
+    "Mehran Ganji": {},
+    "Erik Kaestner": {
+      "orcid": "0000-0003-3252-5365"
     }
   },
   "keywords": [
@@ -30,7 +37,7 @@
       "term": "human"
     },
     {
-      "term": "BIDS derivative"
+      "term": "spatial correlation structure"
     }
   ],
   "related_identifiers": [
@@ -74,5 +81,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "4788e0be1054f73d8b7417c4d45e5dcbbc0ec5371b99d361a0ab799af954e74b"
+  "source_hash": "5a34647e43683ae4eb35deef2e59b78cac33c5ea4e90a05d17fae71b27ce5759"
 }
