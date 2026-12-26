@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Micro-ECoG, unlabeled 2s windows",
-  "description": "A BIDS derivative of human micro-electrocorticography (micro-ECoG) recordings from two participants, originally released by Rogers and colleagues. Recordings were downsampled from 20 kHz to 4 kHz and split into nominal 2 s windows, which are concatenated per participant in release order. The 853 windows (about 0.47 hours of signal) carry no condition labels or timestamps, so window boundaries are discontinuities.",
-  "methods_description": "Recordings were acquired with an Intan RHD2000 system at 20 kHz, using larger nearby electrodes as references and a scalp ground. The source signals were downsampled to 4000 Hz and divided into windows of 8001 samples (about 2 s). The windows were converted from MATLAB arrays to BrainVision float32 with iEEG BIDS sidecars.",
+  "description": "A BIDS derivative of human micro-electrocorticography (micro-ECoG) recordings from two participants, originally deposited on Figshare by Rogers (2019). Recordings were acquired with an Intan RHD2000 system at 20 kHz, downsampled to 4 kHz and split into nominal 2 s windows. The windows are concatenated per participant in release order, with window boundaries marking discontinuities. No condition labels or timestamps are available.",
+  "methods_description": "Micro-ECoG was acquired with an Intan RHD2000 system sampled at 20000 Hz, using larger nearby electrodes as references and a scalp ground, with a built-in 0.1 Hz high-pass and 7500 Hz low-pass filter. Data were downsampled to 4000 Hz and divided into windows of 8001 samples (about 2 s). The windows were concatenated per subject and saved as float32 BrainVision files.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -74,5 +74,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "5a34647e43683ae4eb35deef2e59b78cac33c5ea4e90a05d17fae71b27ce5759"
+  "source_hash": "d5bbde25ecfc04a032b9c32639716f0e91fe7ce5ed2a33a1334a0ed2ca595c99"
 }
