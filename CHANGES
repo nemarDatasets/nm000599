@@ -1,3 +1,9 @@
+1.0.10	2026-12-26
+	- Restored Authors to the sole creator of the Figshare record.
+	- Coordinate system sidecars now state that the grid map is in the Figshare MATLAB file and is not included here.
+	- Clarified the column descriptions in participants.json.
+	- Added the acquisition filter settings from the paper to the README and iEEG sidecars.
+
 1.0.9	2026-12-25
 	- Aligned catalog creators with the dataset record and documented the directory layout.
 
@@ -40,4 +46,3 @@
 
 1.0.1	2026-11-25
   - Prepare for NEMAR publication: add verified EthicsApprovals, synchronize open License where applicable, clean dataset Name, and add standard NEMAR BIDS validation workflows.
-	- Align Authors with dataset metadata and add Directory layout section to README.

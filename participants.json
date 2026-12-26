@@ -3,9 +3,9 @@
     "Description": "Unique participant identifier"
   },
   "species": {
-    "Description": "species"
+    "Description": "Species of the participant"
   },
   "release_title": {
-    "Description": "release field title"
+    "Description": "Value of the title field in the Figshare MATLAB file for this participant"
   }
 }

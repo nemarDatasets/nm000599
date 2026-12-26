@@ -10,7 +10,7 @@ Both human MATLAB arrays were converted. The two mouse recordings were excluded 
 
 ## Recordings and events
 
-The paper describes an Intan RHD2000 system sampled at 20000 Hz, with larger nearby electrodes as references and a scalp ground. The source notes describe downsampling to 4000 Hz and division into nominal 2 s windows. Each window has 8001 samples, or 2.00025 s of stored signal. The two recordings contain 527 windows with 37 channels and 326 windows with 44 channels, respectively. Together they contain 853 windows and 0.47395 hours of signal.
+The paper describes an Intan RHD2000 system sampled at 20000 Hz, with larger nearby electrodes as references and a scalp ground. Acquisition used a built-in 0.1 Hz high-pass and 7500 Hz low-pass filter. The source notes describe downsampling to 4000 Hz and division into nominal 2 s windows. Each window has 8001 samples, or 2.00025 s of stored signal. The two recordings contain 527 windows with 37 channels and 326 windows with 44 channels, respectively. Together they contain 853 windows and 0.47395 hours of signal.
 
 The task label `unstructured` follows the source notes. Each `epoch` event marks one window in release order. The source does not label task or anesthesia changes by window. The BrainVision signals are float32 casts of the deposited values. Physical units are undocumented. Channel tables retain the reference channel numbers and Intan metadata. Electrode coordinates are unavailable.
 

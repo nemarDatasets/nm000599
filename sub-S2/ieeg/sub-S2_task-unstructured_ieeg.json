@@ -3,6 +3,16 @@
   "TaskDescription": "Unlabelled 2.0 s windows; info.txt: experimental tasks and/or changes in anaesthesia occurred during the recordings, but the windows are released without labels.",
   "SamplingFrequency": 4000.0,
   "PowerLineFrequency": 60,
+  "HardwareFilters": {
+    "HighPass": {
+      "CutoffFrequency": 0.1,
+      "Units": "Hz"
+    },
+    "LowPass": {
+      "CutoffFrequency": 7500,
+      "Units": "Hz"
+    }
+  },
   "SoftwareFilters": {
     "Downsampling": {
       "Description": "20 kHz -> 4 kHz by the authors; otherwise unfiltered LFP (info.txt)"
