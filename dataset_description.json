@@ -28,7 +28,7 @@
             "Description": "Windows concatenated per subject into BrainVision float32. Code in code/."
         }
     ],
-    "Version": "1.0.10",
+    "Version": "1.0.11",
     "EthicsApprovals": [
         "All human subject research was conducted in accordance with a study protocol that was reviewed and approved by the UC San Diego Health Institutional Review Board (protocol #121090)."
     ]

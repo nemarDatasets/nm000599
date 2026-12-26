@@ -15,6 +15,13 @@
   },
   "trial_type": {
     "LongName": "Event category",
-    "Description": "Primary categorisation of each event: the name or label of the event as stored in the source marker or annotation."
+    "Description": "Primary categorisation of each event: the name or label of the event as stored in the source marker or annotation.",
+    "Levels": {
+      "epoch": "One deposited window of 8001 samples. The source gives no task or anesthesia label for it."
+    }
+  },
+  "epoch_index": {
+    "LongName": "Window index",
+    "Description": "One-based position of the 2 s window in the release order of the Figshare MATLAB file for this participant."
   }
 }

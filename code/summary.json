@@ -8,7 +8,6 @@
  "n_subjects": 2,
  "hours": 0.473948125,
  "rt_all": true,
- "sourcedata_identical_after_header": true,
  "max_rel_err_f32": 5.960213398287091e-08,
  "n_epochs": 853
 }
