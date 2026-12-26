@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Micro-ECoG, unlabeled 2s windows",
-  "description": "A BIDS derivative of human micro-electrocorticography (micro-ECoG) recordings from two participants, originally deposited on Figshare by Rogers (2019). Recordings were acquired with an Intan RHD2000 system at 20 kHz, downsampled to 4 kHz and split into nominal 2 s windows. The windows are concatenated per participant in release order, with window boundaries marking discontinuities. No condition labels or timestamps are available.",
-  "methods_description": "Micro-ECoG was acquired with an Intan RHD2000 system sampled at 20000 Hz, using larger nearby electrodes as references and a scalp ground, with a built-in 0.1 Hz high-pass and 7500 Hz low-pass filter. Data were downsampled to 4000 Hz and divided into windows of 8001 samples (about 2 s). The windows were concatenated per subject and saved as float32 BrainVision files.",
+  "description": "A BIDS derivative of human micro-electrocorticography (micro-ECoG) recordings from two participants, converted from a public Figshare deposit. Each recording concatenates unlabeled, nominal 2 s windows of local field potential data, downsampled from 20 kHz to 4 kHz. The dataset contains 853 windows (about 0.47 hours) across 37- and 44-channel recordings, with window boundaries representing discontinuities.",
+  "methods_description": "Recordings were acquired with an Intan RHD2000 system at 20 kHz, using a 0.1 Hz high-pass and 7500 Hz low-pass filter, with larger nearby electrodes as references and a scalp ground. Data were downsampled to 4000 Hz, split into windows of 8001 samples, and concatenated per participant into BrainVision float32 files.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -28,9 +28,6 @@
     },
     {
       "term": "human"
-    },
-    {
-      "term": "spatial correlation structure"
     }
   ],
   "related_identifiers": [
@@ -74,5 +71,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "d5bbde25ecfc04a032b9c32639716f0e91fe7ce5ed2a33a1334a0ed2ca595c99"
+  "source_hash": "f348fa1a2a31c7177bfca4c21bc2589ba0040af2c9502d284b3a9eabd60fd08d"
 }
