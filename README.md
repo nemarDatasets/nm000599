@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000599-blue)](https://doi.org/10.82901/nemar.nm000599)
+
 # Micro-ECoG, unlabeled 2s windows
 
 This BIDS derivative contains 2 human micro-ECoG recordings from 2 participants. Each BrainVision recording concatenates the participant’s windows in release order. Window boundaries represent discontinuities. The source gives no timestamps or condition labels from which to reconstruct a continuous experiment.
