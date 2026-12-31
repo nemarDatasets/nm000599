@@ -1,35 +1,36 @@
 {
-    "Name": "Micro-ECoG, unlabeled 2s windows",
-    "BIDSVersion": "1.10.0",
-    "DatasetType": "derivative",
-    "License": "CC-BY-4.0",
-    "Authors": [
-        "Nicholas Rogers"
-    ],
-    "HowToAcknowledge": "Cite Nicholas Rogers (2019), Micro-ECoG, unlabeled 2s windows, Figshare v4, https://doi.org/10.6084/m9.figshare.7633418.v4 and Rogers et al. (2019), https://doi.org/10.1371/journal.pcbi.1006769.",
-    "ReferencesAndLinks": [
-        "https://doi.org/10.6084/m9.figshare.7633418.v4",
-        "https://doi.org/10.1371/journal.pcbi.1006769"
-    ],
-    "SourceDatasets": [
-        {
-            "DOI": "10.6084/m9.figshare.7633418.v4",
-            "URL": "https://doi.org/10.6084/m9.figshare.7633418.v4",
-            "Version": "4"
-        }
-    ],
-    "GeneratedBy": [
-        {
-            "Name": "Authors' preprocessing (Rogers et al. 2019)",
-            "Description": "Downsampled from 20 kHz to 4 kHz, otherwise unfiltered LFP, split into 2.0 s windows (info.txt)."
-        },
-        {
-            "Name": "convert_rogers2019_bids.py",
-            "Description": "Windows concatenated per subject into BrainVision float32. Code in code/."
-        }
-    ],
-    "Version": "1.0.11",
-    "EthicsApprovals": [
-        "All human subject research was conducted in accordance with a study protocol that was reviewed and approved by the UC San Diego Health Institutional Review Board (protocol #121090)."
-    ]
+  "Name": "Micro-ECoG, unlabeled 2s windows",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "derivative",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Nicholas Rogers"
+  ],
+  "HowToAcknowledge": "Cite Nicholas Rogers (2019), Micro-ECoG, unlabeled 2s windows, Figshare v4, https://doi.org/10.6084/m9.figshare.7633418.v4 and Rogers et al. (2019), https://doi.org/10.1371/journal.pcbi.1006769.",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.6084/m9.figshare.7633418.v4",
+    "https://doi.org/10.1371/journal.pcbi.1006769"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.6084/m9.figshare.7633418.v4",
+      "URL": "https://doi.org/10.6084/m9.figshare.7633418.v4",
+      "Version": "4"
+    }
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "Authors' preprocessing (Rogers et al. 2019)",
+      "Description": "Downsampled from 20 kHz to 4 kHz, otherwise unfiltered LFP, split into 2.0 s windows (info.txt)."
+    },
+    {
+      "Name": "convert_rogers2019_bids.py",
+      "Description": "Windows concatenated per subject into BrainVision float32. Code in code/."
+    }
+  ],
+  "Version": "1.0.11",
+  "EthicsApprovals": [
+    "All human subject research was conducted in accordance with a study protocol that was reviewed and approved by the UC San Diego Health Institutional Review Board (protocol #121090)."
+  ],
+  "DatasetDOI": "10.82901/nemar.nm000599"
 }
