@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Micro-ECoG, unlabeled 2s windows",
-  "description": "A BIDS derivative of human micro-electrocorticography (micro-ECoG) recordings from two participants, converted from a public Figshare deposit. Each recording concatenates unlabeled, nominal 2 s windows of local field potential data, downsampled from 20 kHz to 4 kHz. The dataset contains 853 windows (about 0.47 hours) across 37- and 44-channel recordings, with window boundaries representing discontinuities.",
-  "methods_description": "Recordings were acquired with an Intan RHD2000 system at 20 kHz, using a 0.1 Hz high-pass and 7500 Hz low-pass filter, with larger nearby electrodes as references and a scalp ground. Data were downsampled to 4000 Hz, split into windows of 8001 samples, and concatenated per participant into BrainVision float32 files.",
+  "description": "A BIDS derivative of human micro-electrocorticography (micro-ECoG) recordings from two participants, originally released as unlabeled 2-second windows. Each participant's windows are concatenated in release order into a BrainVision recording, with window boundaries marking discontinuities. The dataset comprises 853 windows (about 0.47 hours) of 4 kHz local field potential data with no condition labels or timestamps.",
+  "methods_description": "Recordings were acquired with an Intan RHD2000 system at 20 kHz, with a 0.1 Hz high-pass and 7500 Hz low-pass filter, larger nearby electrodes as references, and a scalp ground. Signals were downsampled to 4 kHz and split into windows of 8001 samples. Windows were concatenated per participant and converted to BrainVision float32 format.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -21,13 +21,13 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
     },
     {
-      "term": "intracranial EEG"
+      "term": "local field potentials"
     },
     {
-      "term": "local field potential"
+      "term": "iEEG"
     },
     {
-      "term": "human"
+      "term": "spatial correlation structure"
     }
   ],
   "related_identifiers": [
@@ -58,7 +58,7 @@
     "ieeg"
   ],
   "sizes": [
-    "2.94 GB (7 files)"
+    "1.01 GB (5 files)"
   ],
   "formats": [
     ".eeg",
@@ -71,5 +71,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "f348fa1a2a31c7177bfca4c21bc2589ba0040af2c9502d284b3a9eabd60fd08d"
+  "source_hash": "9d39bff5cfe503d9d89e1bd50778a8165ce1d3468a15b64c6c34150d1ec113a5"
 }
